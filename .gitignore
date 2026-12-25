@@ -1,0 +1,27 @@
+# Exclude large zip archive & duplicate raw texture copy (already in assets/ and unity_project/)
+*.zip
+*.blend1
+__pycache__/
+*.pyc
+.DS_Store
+
+# Keep UE5 configs, scripts, FBX meshes, BakedGI, Audio; avoid duplicating raw textures 3x in git
+ue5_project/Content/RawAssets/Textures/
+ue5_project/Intermediate/
+ue5_project/Saved/
+ue5_project/DerivedDataCache/
+
+# Unity generated folders
+unity_project/Library/
+unity_project/Temp/
+unity_project/Obj/
+unity_project/Logs/
+unity_project/UserSettings/
+
+# Keep only final V3 phone-polished renders
+renders/r1_*
+renders/r2_*
+renders/final_*
+renders/v3_main_pov.png
+renders/v3_mid_alley.png
+renders/v3_cafe_close.png

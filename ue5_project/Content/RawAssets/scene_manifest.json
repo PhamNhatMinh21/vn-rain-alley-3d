@@ -1,0 +1,243 @@
+{
+  "project": "VNRainAlley",
+  "target_hardware": "Intel Core i5-13500H (Iris Xe 80 EU) + 16 GB RAM",
+  "total_triangles": 76472,
+  "meshes": {
+    "SM_AlleyRoad_Main": {
+      "triangles": 8640,
+      "materials": [
+        "M_AlleyRoad_WetPuddles"
+      ]
+    },
+    "SM_AlleyCurbs_And_Floor": {
+      "triangles": 2054,
+      "materials": [
+        "M_AlleyRoad_WetPuddles",
+        "M_ConcreteCurb_Moss",
+        "M_Metal_DarkRusty",
+        "M_Tile_GachBong"
+      ]
+    },
+    "SM_AlleyBuildings_Main": {
+      "triangles": 37798,
+      "materials": [
+        "M_Wall_CafeYellow",
+        "M_ConcreteCurb_Moss",
+        "M_Wall_DampGrey",
+        "M_Wood_Weathered",
+        "M_Metal_Chrome",
+        "M_Glass_Wet",
+        "M_Plastic_RedStool",
+        "M_VN_Calendar",
+        "M_Cable_Black",
+        "M_IronGate_GreenRust",
+        "M_Lamp_WarmGlow",
+        "M_Metal_DarkRusty",
+        "M_TinRoof_Rusty",
+        "M_WoodShutter_VN_Green",
+        "M_Window_InteriorWarm",
+        "M_Wall_OldTeal",
+        "M_Wall_DamagedBrickPlaster",
+        "M_MetalShutter_Rust",
+        "M_Wall_EndOchre",
+        "M_Tile_GachBong",
+        "M_ClayRoofTiles",
+        "M_Cafe_WainscotTile"
+      ]
+    },
+    "SM_Interactive_CafeLightbox": {
+      "triangles": 88,
+      "materials": [
+        "M_Metal_DarkRusty",
+        "M_Sign_CafeLightbox"
+      ]
+    },
+    "SM_AlleyProps_StreetLife": {
+      "triangles": 15936,
+      "materials": [
+        "M_Metal_DarkRusty",
+        "M_Sign_TapHoa",
+        "M_Cafe_MenuBoard",
+        "M_HousePlate_42_18",
+        "M_Wood_Weathered",
+        "M_Glass_Wet",
+        "M_IcedCoffee",
+        "M_Plastic_RedStool",
+        "M_Metal_Chrome",
+        "M_Plastic_BlueStool",
+        "M_TerracottaPot",
+        "M_Foliage_WetLeaf",
+        "M_Bougainvillea_Pink",
+        "M_Cable_Black",
+        "M_IronGate_GreenRust",
+        "M_Moto_DarkRed",
+        "M_Moto_CreamShield",
+        "M_Moto_BlackSeat",
+        "M_Moto_TailRed",
+        "M_VN_LicensePlate",
+        "M_PVC_Pipe"
+      ]
+    },
+    "SM_AlleyUtilities_PoleCables": {
+      "triangles": 11884,
+      "materials": [
+        "M_ConcretePole",
+        "M_Metal_DarkRusty",
+        "M_AC_Unit",
+        "M_PoleFlyer",
+        "M_Lamp_SodiumGlow",
+        "M_Lamp_WarmGlow",
+        "M_Glass_Wet",
+        "M_Cable_Black",
+        "M_PVC_Pipe"
+      ]
+    },
+    "SM_Interactive_EndDoor": {
+      "triangles": 72,
+      "materials": [
+        "M_Wood_Weathered"
+      ]
+    }
+  },
+  "interactive_door_location_m": [
+    -0.6100000143051147,
+    16.5,
+    0.14000000059604645
+  ],
+  "player_start_m": [
+    0.25,
+    -0.3,
+    0.96
+  ],
+  "lights_m": [
+    {
+      "name": "L_CafeInterior",
+      "type": "POINT",
+      "loc": [
+        -2.85,
+        3.3,
+        2.32
+      ],
+      "color": [
+        1.0,
+        0.7,
+        0.36
+      ],
+      "intensity": 1800,
+      "radius_cm": 480,
+      "interactive_group": "cafe"
+    },
+    {
+      "name": "L_CafeSign_Glow",
+      "type": "POINT",
+      "loc": [
+        -1.35,
+        3.15,
+        2.48
+      ],
+      "color": [
+        1.0,
+        0.78,
+        0.44
+      ],
+      "intensity": 900,
+      "radius_cm": 380,
+      "interactive_group": "cafe"
+    },
+    {
+      "name": "L_StreetLamp_Sodium",
+      "type": "SPOT",
+      "loc": [
+        0.6,
+        7.35,
+        5.52
+      ],
+      "color": [
+        1.0,
+        0.66,
+        0.28
+      ],
+      "intensity": 6500,
+      "radius_cm": 950,
+      "outer_cone": 62.0
+    },
+    {
+      "name": "L_TapHoa_Porch",
+      "type": "POINT",
+      "loc": [
+        1.68,
+        8.9,
+        2.48
+      ],
+      "color": [
+        1.0,
+        0.74,
+        0.4
+      ],
+      "intensity": 1200,
+      "radius_cm": 420,
+      "interactive_group": "taphoa"
+    },
+    {
+      "name": "L_EndHouse_Porch",
+      "type": "POINT",
+      "loc": [
+        -0.15,
+        15.95,
+        2.46
+      ],
+      "color": [
+        1.0,
+        0.68,
+        0.34
+      ],
+      "intensity": 1500,
+      "radius_cm": 460
+    },
+    {
+      "name": "L_EndFoyer",
+      "type": "POINT",
+      "loc": [
+        -0.15,
+        17.6,
+        2.3
+      ],
+      "color": [
+        1.0,
+        0.74,
+        0.42
+      ],
+      "intensity": 950,
+      "radius_cm": 350
+    }
+  ],
+  "reflection_captures_m": [
+    {
+      "name": "RC_AlleyFore",
+      "loc": [
+        0.0,
+        2.8,
+        1.4
+      ],
+      "radius_cm": 550
+    },
+    {
+      "name": "RC_AlleyMid",
+      "loc": [
+        0.0,
+        8.2,
+        1.8
+      ],
+      "radius_cm": 650
+    },
+    {
+      "name": "RC_AlleyEnd",
+      "loc": [
+        0.0,
+        14.5,
+        1.6
+      ],
+      "radius_cm": 550
+    }
+  ]
+}
